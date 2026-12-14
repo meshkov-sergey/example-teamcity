@@ -13,6 +13,9 @@ public class Welcomer{
 		return "Not enough gold";
 	}
 	public String saySome(){
+	public String sayHunterReply() {
+		return "The hunter must hunt, even in the waking world.";
+	}
 		return "something in the way";
 	}
 }

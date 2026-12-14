@@ -30,6 +30,10 @@ public class WelcomerTest {
 	}
 	@Test
 	public void welcomerSaysSomething(){
+	@Test
+	public void welcomerSaysHunterReply() {
+		assertThat(welcomer.sayHunterReply(), containsString("hunter"));
+	}
 		assertThat(welcomer.saySome(), containsString("something"));
 	}
 }
