@@ -14,8 +14,8 @@
 	</properties>
 	<distributionManagement>
 		<repository>
-				<id>nexus</id>
-				<url>http://51.250.13.64:8081/repository/maven-releases</url>
+				<id>nexus-releases</id>
+				<url>http://153.51.117.13:8081/repository/maven-releases-hw/</url>
 		</repository>
 	</distributionManagement>
 	<dependencies>
